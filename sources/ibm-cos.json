@@ -1,0 +1,19 @@
+{
+  "vendor": "ibm-cos",
+  "namespace": "com.ibm.cos",
+  "baselineNamespace": "com.amazonaws.s3",
+  "repo": "https://github.com/IBM/ibm-cos-sdk-python-core",
+  "ref": "2.16.2",
+  "files": [
+    "ibm_botocore/data/s3/2006-03-01/service-2.json",
+    "ibm_botocore/data/s3/2006-03-01/paginators-1.json",
+    "ibm_botocore/data/s3/2006-03-01/waiters-2.json",
+    "ibm_botocore/data/s3/2006-03-01/endpoint-rule-set-1.json"
+  ],
+  "sha256": {
+    "ibm_botocore/data/s3/2006-03-01/service-2.json": "520dcebe82165b3a19be5011632a666affc0c65f618d9815c622459167ab00cc",
+    "ibm_botocore/data/s3/2006-03-01/paginators-1.json": "f0ff70c8bace43960a5d82424a0fb3000c01da63b36970aae8a5b7dfe284836e",
+    "ibm_botocore/data/s3/2006-03-01/waiters-2.json": "9b44492319c95bbbba7a62e3635db4d6b99f78ac60cf57fb54353ba8a24e2387",
+    "ibm_botocore/data/s3/2006-03-01/endpoint-rule-set-1.json": "739bba058f09d81b1afbe4ae9d35e172b0ddc0449d0f11d320672a6d3d8196ab"
+  }
+}

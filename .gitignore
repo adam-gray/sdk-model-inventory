@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Generated reference outputs (produce with `sdk-model-inventory generate`)
+/snapshots/
+/reports/
+/proposals/
+htmlcov/
+dist/
+build/

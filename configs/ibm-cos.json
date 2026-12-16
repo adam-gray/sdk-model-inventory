@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "vendor": "ibm-cos",
+  "baseDir": "..",
+  "source": "sources/ibm-cos.json",
+  "baseline": {
+    "repo": "https://github.com/aws/api-models-aws",
+    "ref": "b31319e3813d8737c5930cb477e9edc0857d2df2",
+    "file": "models/s3/service/2006-03-01/s3-2006-03-01.json",
+    "sha256": "1e10ed99d1ae61dac51ba16cb1159b94284aa20d2ff6783a53bc49e74cb2bfb5"
+  },
+  "outputs": {
+    "snapshot": "snapshots/ibm-cos.json",
+    "diffReport": "reports/ibm-cos-vs-aws-s3.json",
+    "proposal": "proposals/ibm-cos.draft.yaml",
+    "proposalReport": "reports/ibm-cos-proposal.json"
+  },
+  "existingOverlay": null
+}
